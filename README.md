@@ -23,32 +23,44 @@ and customer segmentation insights.
 ## 📈 Dashboard Visualizations
 
 ### 1. Sales by Region
+<iframe src="assets/01_sales_by_region.html" width="100%" height="450" frameborder="0"></iframe>
 **Key Insight:** West region dominates with $725,457.82 in sales, followed by East region at $678,781.24.
-- See `assets/01_sales_by_region.html` for interactive chart
+
+---
 
 ### 2. Sales Distribution by Category
+<iframe src="assets/02_sales_by_category.html" width="100%" height="450" frameborder="0"></iframe>
 **Key Insight:** Technology leads with 36.4% of total sales ($836,154), followed by Furniture and Office Supplies.
-- See `assets/02_sales_by_category.html` for interactive chart
+
+---
 
 ### 3. Top 10 Products by Sales
+<iframe src="assets/03_top_products.html" width="100%" height="550" frameborder="0"></iframe>
 **Key Insight:** Canon imageCLASS 2200 Advanced Copier is the top-selling product with $61,599.82 in sales.
-- See `assets/03_top_products.html` for interactive chart
+
+---
 
 ### 4. Profit by Region
+<iframe src="assets/04_profit_by_region.html" width="100%" height="450" frameborder="0"></iframe>
 **Key Insight:** West region also leads in profitability with $91,636.45 profit, but all regions are profitable.
-- See `assets/04_profit_by_region.html` for interactive chart
+
+---
 
 ### 5. Monthly Sales & Profit Trends
+<iframe src="assets/05_monthly_trend.html" width="100%" height="450" frameborder="0"></iframe>
 **Key Insight:** Clear seasonal patterns visible with peaks in November-December (holiday season) and September.
-- See `assets/05_monthly_trend.html` for interactive chart
+
+---
 
 ### 6. Sales & Profit by Customer Segment
+<iframe src="assets/06_segment_analysis.html" width="100%" height="450" frameborder="0"></iframe>
 **Key Insight:** Consumer segment drives 60% of sales but Home Office has the highest profit margin (14.03%).
-- See `assets/06_segment_analysis.html` for interactive chart
+
+---
 
 ### 7. Top 10 States by Sales
+<iframe src="assets/07_top_states.html" width="100%" height="450" frameborder="0"></iframe>
 **Key Insight:** California leads with $458,505.70 in sales, followed by Texas and New York.
-- See `assets/07_top_states.html` for interactive chart
 
 ---
 
@@ -69,7 +81,7 @@ internship/1/
 │   ├── project_notes.md
 │   └── insights.md
 │
-├── assets/                               # Exported visualizations (HTML)
+├── assets/                               # Exported visualizations
 │   ├── 01_sales_by_region.html
 │   ├── 02_sales_by_category.html
 │   ├── 03_top_products.html
@@ -80,8 +92,9 @@ internship/1/
 │
 ├── README.md                             # This file
 ├── GETTING_STARTED.md
-├── Export_Visuals_and_Push.ipynb
+├── Setup_Visuals_and_Push.ipynb
 └── .git/
+
 ```
 
 ---
@@ -90,7 +103,7 @@ internship/1/
 
 - **Data Analysis:** Python (Pandas, NumPy)
 - **Visualization:** Plotly, Matplotlib, Seaborn, Power BI
-- **Dataset Source:** Kaggle - Global Superstore Dataset
+- **Dataset Source:** Kaggle - saidhamedsaidmohamed/superstore-sales-dataset
 - **Version Control:** Git & GitHub
 
 ---
@@ -146,14 +159,7 @@ internship/1/
 jupyter notebook Data/Dashboard_Analysis.ipynb
 ```
 
-### View Interactive Visualizations
-Open any HTML file in the `assets/` folder with your web browser to interact with the charts:
-```bash
-# Example: Open first visualization
-start assets/01_sales_by_region.html
-```
-
-### Recreate All Visuals
+### Recreate Visuals
 ```bash
 jupyter notebook Export_Visuals_and_Push.ipynb
 ```
